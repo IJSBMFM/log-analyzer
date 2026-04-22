@@ -1,0 +1,31 @@
+=== ОТЧЁТ ПО ЛОГАМ ===
+
+📊 Всего логов: 372
+
+📈 По уровням:
+  TRACE: 0
+  DEBUG: 116
+  INFO: 249
+  WARN: 1
+  ERROR: 6
+
+⏰ Период:
+  Старт: 2026-04-11T23:35
+  Конец: 2026-04-16T10:51:28
+
+📅 По дням:
+  2026-04-11: 20
+  2026-04-12: 40
+  2026-04-13: 85
+  2026-04-14: 86
+  2026-04-16: 141
+
+❌ Самый ошибочный день:
+  2026-04-14 (4 ошибок)
+
+🔝 Топ сообщений:
+  Вызов datacollector-service, operationType = PENALTY_CALCULATION — 55
+   Запрос к datacollector-service прошел успешно! — 55
+    Запрос к datacollector-service прошел успешно! — 54
+   Вызов datacollector-service, operationType = COMISSION_CALCULATION — 34
+    Вызов datacollector-service, operationType = COMISSION_CALCULATION — 21
